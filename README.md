@@ -374,3 +374,7 @@ Authorization codes are only valid for a few minutes. Start the OAuth flow again
 - Ensure `.env` file has `QBO_CREDENTIAL_MODE=aws`
 - Check your AWS credentials and permissions
 - Verify the secret and parameter names match your configuration
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
